@@ -1,0 +1,51 @@
+{
+  "summary": "Market analysis for Data Analyst roles in Bangalore based on 58 relevant postings out of 78 fetched listings. Hiring activity is active with 43% of postings added in the past 7 days, heavily emphasizing data analytics and business intelligence, though salary disclosure remains rare at 9%.",
+  "insights": [
+    {
+      "finding": "Out of 78 fetched listings, 58 relevant Data Analyst postings were identified in Bangalore, with 43% published within the last 7 days and a median posting age of 8.0 days.",
+      "confidence": "High",
+      "n_postings": 58
+    },
+    {
+      "finding": "Salary transparency is low across the market, with only 5 postings disclosing compensation details out of 58 relevant roles.",
+      "confidence": "Low",
+      "n_postings": 5
+    },
+    {
+      "finding": "Data analytics is the top required skill across the region, appearing in 12 postings, followed closely by business intelligence in 11 postings.",
+      "confidence": "Low",
+      "n_postings": 12
+    },
+    {
+      "finding": "Advanced capabilities in data science and analytics are specifically sought after in 6 postings each, while artificial intelligence is required in 5 postings.",
+      "confidence": "Low",
+      "n_postings": 6
+    },
+    {
+      "finding": "Core functional skills including data quality, financial analysis, data visualization, and reporting are requested in 4 postings each.",
+      "confidence": "Low",
+      "n_postings": 4
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "salary_band": "INR 1,100,000 - INR 1,775,000 per annum (pay is rarely disclosed, with only 9% of postings providing figures)",
+    "top_skills": [
+      "data analytics",
+      "business intelligence",
+      "data science",
+      "analytics",
+      "artificial intelligence"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "With 43% of 58 relevant postings listed within the last 7 days and multiple enterprise employers recruiting, employers are actively competing for analytics talent in Bangalore."
+  },
+  "run_notes": [
+    "Request: role='Data Analyst', location='Bangalore', details=''",
+    "Search plan: {'title_variants': ['Data Analyst', 'Senior Data Analyst', 'Business Intelligence Analyst', 'Data Analytics Specialist'], 'location': 'Bangalore', 'country': 'in', 'max_days_old': 30, 'target_postings': 100}",
+    "Search plan approved by user.",
+    "Fetched 78 unique postings so far."
+  ]
+}
